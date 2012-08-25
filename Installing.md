@@ -21,4 +21,4 @@ Note: This will create a directory for it, there's no need to create one.
    > The map you want to load, including houses and spawns files
 NOTE: Change the Map name you're going to load in
    > modules/mapeditor_startup/startup.lua
-### Finally, run the binary and enjoy.
+# Finally, run the binary and enjoy.
