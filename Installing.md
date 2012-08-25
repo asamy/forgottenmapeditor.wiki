@@ -1,6 +1,6 @@
-This page explains how to install the **forgottenmapeditor** module as a "third-party" module with otclient
+**This page explains how to install the **forgottenmapeditor** module as a "third-party" module with otclient**
 
-First, you need to obtain an otclient binary if you haven't done so from here: [OT Client Repo](https://github.com/edubart/otclient/downloads/) Read the wiki in there to learn how to compile it.
+**First, you need to obtain an otclient binary if you haven't done so from here: [OT Client Repo](https://github.com/edubart/otclient/downloads/) Read the wiki in there to learn how to compile it.**
 
 Second, you need git, download it from [Git for Windows](http://git-scm.com/download/win) on Linux, just launch your package manager, for example, in APT based distros:
    > apt-get install git
@@ -19,6 +19,7 @@ Fourth, copy the following files to data/:
    > monster folder
    > (Optionally) npc's folder(Only XML Files!)
    > The map you want to load, including houses and spawns files
+
 NOTE: Change the Map name you're going to load in
    > modules/mapeditor_startup/startup.lua
 
