@@ -1,4 +1,4 @@
-**This page explains how to install the **forgottenmapeditor** module as a "third-party" module with otclient
+**This page explains how to install the forgottenmapeditor module as a "third-party" module with otclient**
 
 **First** you need to obtain an otclient binary if you haven't done so from here: [OT Client Repo](https://github.com/edubart/otclient/downloads/) Read the wiki in there to learn how to compile it.
 
