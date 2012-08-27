@@ -11,6 +11,14 @@ and then do (This step applies for both windows and linux or even mac os, though
 Note: This will create a directory for it, there's no need to create one.
 
 **Third** copy the the otclient binary with it's modules to the forgottenmapeditor folder.
+**Note** Make sure to make a folder for the otclient modules.  So your directory tree would look like this:
+  * forgottenmapeditor/
+      * data/
+      * modules/
+      * otclient/
+      *    modules/
+      * otclient.exe
+      * ...
 
 **Fourth** copy the following files to data/:
    > Tibia.dat
