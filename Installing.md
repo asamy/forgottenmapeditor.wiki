@@ -16,21 +16,21 @@ Note: This will create a directory for it, there's no need to create one.
       * data/
       * modules/
       * otclient/
-      *    modules/
+      *    modules/  (inside otclient/)
       * otclient.exe
       * ...
 
 **Fourth** copy the following files to data/:
-   > Tibia.dat
-   > Tibia.spr
+   * Tibia.dat
+   * Tibia.spr
 
    From Tibia
    and then from your Server:
-   > items.otb
-   > items.xml
-   > monster folder
-   > (Optionally) npc's folder(Only XML Files!)
-   > The map you want to load, including houses and spawns files
+   * items.otb
+   * items.xml
+   * monster folder
+   * (Optionally) npc's folder(Only XML Files!)
+   * The map you want to load, including houses and spawns files
 
 NOTE: Change the Map name you're going to load in
    > modules/mapeditor_startup/startup.lua
