@@ -1,5 +1,6 @@
 **Workaround the issue "otclient module is not found"**
- Make sure you *replace* the path of the otclient module in:
+
+Make sure you *replace* the path of the otclient module in:
      * forgottenmapeditor/init.lua
  If you have followed the guide written over here in the wiki page "Installing", then this is for you.
 Simply replace the following line:
