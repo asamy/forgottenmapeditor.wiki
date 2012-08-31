@@ -9,7 +9,7 @@ Simply replace the following line:
 with the following:
 > if not g_resources.addSearchPath(g_resources.getWorkDir() .. "otclient/modules", true) then
 
-Notice the difference, the .. indicates the previous dir of the current working directory which is "forgottenmapeditor" and the previous directory is, let's say your home folder.
+Notice the difference, the .. indicates the previous dir of the current working directory which is let's say your home folder or desktop, wherever you have your forgottenmapeditor.
 
 
 **...  Sounds a bit dumb doesn't it?**
