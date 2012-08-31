@@ -4,10 +4,10 @@ Make sure you *replace* the path of the otclient module in:
      * forgottenmapeditor/init.lua
  If you have followed the guide written over here in the wiki page "Installing", then this is for you.
 Simply replace the following line:
->> if not g_resources.addSearchPath(g_resources.getWorkDir() .. "../otclient/modules", true) then
+> if not g_resources.addSearchPath(g_resources.getWorkDir() .. "../otclient/modules", true) then
 
 with the following:
->> if not g_resources.addSearchPath(g_resources.getWorkDir() .. "otclient/modules", true) then
+> if not g_resources.addSearchPath(g_resources.getWorkDir() .. "otclient/modules", true) then
 
 Notice the difference, the .. indicates the previous dir of the current working directory which is "forgottenmapeditor" and the previous directory is, let's say your home folder.
 
