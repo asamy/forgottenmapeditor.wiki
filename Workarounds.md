@@ -1,0 +1,19 @@
+**Workaround the issue "otclient module is not found"**
+ Make sure you *replace* the path of the otclient module in:
+     * forgottenmapeditor/init.lua
+ If you have followed the guide written over here in the wiki page "Installing", then this is for you.
+Simply replace the following line:
+>> if not g_resources.addSearchPath(g_resources.getWorkDir() .. "../otclient/modules", true) then
+
+with the following:
+>> if not g_resources.addSearchPath(g_resources.getWorkDir() .. "otclient/modules", true) then
+
+Notice the difference, the .. indicates the previous dir of the current working directory which is "forgottenmapeditor" and the previous directory is, let's say your home folder.
+
+
+**...  Sounds a bit dumb doesn't it?**
+Well, for easier development I like to have my tree like so:
+   * /home/niczkx/otclient/...
+   * /home/niczkx/forgottenmapeditor
+
+So whenever I edit the source code and compile, all I have to do is move the binary to the forgottenmapeditor directory and run through that.  It could be even easier if I had moved the whole thing into the otclient directory but I believe git would get confused ;-)  
