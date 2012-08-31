@@ -7,7 +7,9 @@
 
 And then clone the repo:
    > git clone https://github.com/niczkx/forgottenmapeditor.git
+
 **Note** This step applies for both windows and linux or even mac os, though, alternatively, you can choose to use GUI for git)
+
 **Note** This will create a directory for it, there's no need to create one.
 
 **Third** copy the the otclient binary with it's modules to the forgottenmapeditor folder.
