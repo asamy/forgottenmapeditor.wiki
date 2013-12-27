@@ -13,18 +13,10 @@ And then clone the repo:
 **Note** This will create a directory for it, there's no need to create one.
 
 **Third** copy the the otclient binary with it's modules to the forgottenmapeditor folder.
-**Note** Make sure to make a folder for the otclient modules.  So your directory tree would look like this:
   * forgottenmapeditor/
-      * data/
-           * ...
-      * modules/
-           * the real modules obtained from the checkout should go here.
-      * otclient/
-           * modules/  (Get it from otclient repo)
       * otclient.exe
-      * ... and so on ...
 
-**Fourth** copy the following files to data/:
+**Fourth** copy the following files to data/materials/VERSION (where VERSION is something like 1010):
    * Tibia.dat
    * Tibia.spr
 
@@ -34,9 +26,10 @@ And then clone the repo:
    * items.xml
    * monster folder
    * (Optionally) npc's folder(Only XML Files!)
-   * The map you want to load, including houses and spawns files
 
-Remember to modify:
+Place the map you want to load wherever you want under /data/materials.
+
+If you want to auto load a specific version on each start up, modify the file:
    > forgottenmapeditor/modules/mapeditor_startup/startup.lua
 
-**Finally** Run the binary and enjoy.
+Now you can safely run the binary (otclient.exe).
