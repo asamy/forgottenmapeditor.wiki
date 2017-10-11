@@ -6,7 +6,7 @@
    > apt-get install git
 
 And then clone the repo:
-   > git clone https://github.com/niczkx/forgottenmapeditor.git
+   > git clone https://github.com/asamy/forgottenmapeditor.git
 
 **Note** This step applies for both windows and linux or even mac os, though, alternatively, you can choose to use GUI for git)
 
